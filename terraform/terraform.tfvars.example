@@ -1,0 +1,4 @@
+aws_region        = "eu-west-2"
+project_name      = "serverless-backend"
+environment       = "dev"
+lambda_source_dir = "../backend/dist"

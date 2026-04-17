@@ -1,0 +1,21 @@
+{
+  "name": "terraform-serverless-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript Lambda handler implementing CRUD over a DynamoDB items table",
+  "scripts": {
+    "build": "esbuild src/handler.ts --bundle --platform=node --target=node20 --format=cjs --outfile=dist/handler.js --external:@aws-sdk/* --minify",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-dynamodb": "^3.650.0",
+    "@aws-sdk/lib-dynamodb": "^3.650.0",
+    "@types/aws-lambda": "^8.10.145",
+    "@types/node": "^20.14.0",
+    "esbuild": "^0.23.1",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
